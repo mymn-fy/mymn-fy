@@ -4,7 +4,7 @@
 
 ## ✦ Now Playing
 
-<a href="https://open.spotify.com/intl-id/track/2BCYKFDWnZi9PMkZiemQh1?si=4cee10171076421f"><img src="https://spotify-cards.fossian.com/api?name=Film%20Favorit&color=A0C3D2" alt="Now Playing" width="300"></a>
+<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31o25xk4lpkukvfzu5efk47mmgq4&cover_image=true&theme=apple&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=light" alt="Now Playing"></a>
 
 ## ✦ Past Projects
 
