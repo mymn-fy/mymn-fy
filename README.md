@@ -4,7 +4,7 @@
 
 ## ✦ Now Playing
 
-<a href="https://github.com/kittinan/spotify-github-profile"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31o25xk4lpkukvfzu5efk47mmgq4&cover_image=true&theme=apple&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=light" alt="Now Playing"></a>
+<a href="https://open.spotify.com/intl-id/track/2BCYKFDWnZi9PMkZiemQh1?si=f8283540da3a4821"><img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31o25xk4lpkukvfzu5efk47mmgq4&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=53b14f&bar_color_cover=false" alt="Now Playing"></a>
 
 ## ✦ Past Projects
 
