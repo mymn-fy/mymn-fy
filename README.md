@@ -1,10 +1,8 @@
-# Hi, I'm Min:
+![Hi, I'm Min:](https://user-images.githubusercontent.com/10498744/210012254-234538ff-d198-48aa-8964-37e6fd45d227.gif)
+
+## Hi, I'm Min
 
 > I like building small tools that make my day easier. Mostly writing code through VS Code with help by some AI Agent these days.
-
-## ✦ Now Playing
-
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31o25xk4lpkukvfzu5efk47mmgq4&cover_image=true&theme=spotify-embed&show_offline=false&background_color=121212&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=53b14f&bar_color_cover=false)](https://open.spotify.com/intl-id/track/2BCYKFDWnZi9PMkZiemQh1?si=f8283540da3a4821)
 
 ## ✦ Past Projects
 
